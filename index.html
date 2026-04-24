@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Улыбашки — Детская стоматология без слёз</title>
+<meta name="description" content="Детская стоматология, где ребёнок не плачет. Мультики, подарки, игровая, врачи-аниматоры. Приходите за улыбкой!">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          'display': ['Fredoka', 'sans-serif'],
+          'body': ['Nunito', 'sans-serif'],
+        },
+        colors: {
+          'sky': '#5EC5F0',
+          'sky-dark': '#2AA7DA',
+          'sunny': '#FFD166',
+          'pink': '#FF7FB5',
+          'mint': '#7FE0C4',
+          'purple': '#A78BFA',
+          'cream': '#FFFAF0',
+          'ink': '#2D3561',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Nunito', sans-serif; }
+  .font-display { font-family: 'Fredoka', sans-serif; }
+  html { scroll-behavior: smooth; }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+  }
+  .float { animation: float 4s ease-in-out infinite; }
+  .float-slow { animation: float 6s ease-in-out infinite; }
+  .float-delayed { animation: float 5s ease-in-out infinite 1s; }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+  }
+  .wiggle { animation: wiggle 3s ease-in-out infinite; }
+
+  @keyframes bounce-soft {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  .bounce-soft { animation: bounce-soft 2s ease-in-out infinite; }
+
+  .card {
+    transition: all 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-6px) rotate(-1deg);
+  }
+  .btn-sky {
+    background: linear-gradient(135deg, #5EC5F0, #2AA7DA);
+    box-shadow: 0 6px 0 #1E8BBA, 0 10px 20px rgba(46,167,218,0.3);
+    transition: all 0.2s;
+  }
+  .btn-sky:hover { transform: translateY(2px); box-shadow: 0 4px 0 #1E8BBA, 0 6px 15px rgba(46,167,218,0.3); }
+  .btn-pink {
+    background: linear-gradient(135deg, #FF7FB5, #FF5A9E);
+    box-shadow: 0 6px 0 #E8448A, 0 10px 20px rgba(255,90,158,0.3);
+    transition: all 0.2s;
+  }
+  .btn-pink:hover { transform: translateY(2px); box-shadow: 0 4px 0 #E8448A, 0 6px 15px rgba(255,90,158,0.3); }
+
+  .blob-bg {
+    background: radial-gradient(circle at top right, rgba(127,224,196,0.3), transparent 50%),
+                radial-gradient(circle at bottom left, rgba(255,127,181,0.3), transparent 50%),
+                linear-gradient(135deg, #FFFAF0, #FFE8F0);
+  }
+
+  .cloud-shape {
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.08));
+  }
+</style>
+</head>
+<body class="bg-cream text-ink overflow-x-hidden">
+
+<!-- Top strip -->
+<div class="bg-sunny text-ink text-center py-2 font-bold text-sm">
+  🎁 Каждому малышу — подарок после визита!
+</div>
+
+<!-- Nav -->
+<nav class="sticky top-0 z-50 bg-white/90 backdrop-blur shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+    <a href="#" class="flex items-center gap-3">
+      <div class="w-12 h-12 bg-gradient-to-br from-sky to-sky-dark rounded-2xl flex items-center justify-center text-white text-2xl wiggle">🦷</div>
+      <div>
+        <div class="font-display font-bold text-2xl text-sky-dark">Улыбашки</div>
+        <div class="text-xs text-ink/60">детская стоматология</div>
+      </div>
+    </a>
+    <div class="hidden lg:flex gap-6 font-bold text-ink">
+      <a href="#services" class="hover:text-sky-dark transition">Услуги</a>
+      <a href="#team" class="hover:text-sky-dark transition">Наши доктора</a>
+      <a href="#prices" class="hover:text-sky-dark transition">Цены</a>
+      <a href="#parents" class="hover:text-sky-dark transition">Родителям</a>
+    </div>
+    <a href="#form" class="btn-pink text-white px-6 py-3 rounded-full font-bold">Записаться</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="blob-bg relative py-20 md:py-28 overflow-hidden">
+  <!-- Floating decorations -->
+  <div class="absolute top-20 left-10 text-7xl float opacity-70">⭐</div>
+  <div class="absolute top-40 right-20 text-6xl float-delayed opacity-70">🌈</div>
+  <div class="absolute bottom-20 left-1/4 text-5xl float-slow opacity-70">🎈</div>
+  <div class="absolute top-1/3 right-1/3 text-5xl float opacity-70">✨</div>
+
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full text-sm font-bold mb-6 shadow-md">
+          <span class="text-pink">❤</span> Любимая детская стоматология Москвы
+        </div>
+        <h1 class="font-display font-bold text-5xl md:text-7xl leading-tight mb-6">
+          Где малыши <br>
+          <span class="text-sky-dark">смеются</span>, а не <span class="text-pink line-through opacity-70">плачут</span>!
+        </h1>
+        <p class="text-xl text-ink/70 mb-8 leading-relaxed">
+          Мы превращаем визит к стоматологу в приключение. Мультики, игровая, врачи-волшебники и подарки — это наш рецепт здоровых зубов.
+        </p>
+        <div class="flex flex-wrap gap-4 mb-10">
+          <a href="#form" class="btn-pink text-white px-8 py-4 rounded-full font-bold text-lg">Записаться на приём</a>
+          <a href="#services" class="bg-white text-sky-dark px-8 py-4 rounded-full font-bold text-lg border-2 border-sky hover:bg-sky hover:text-white transition">Узнать больше</a>
+        </div>
+        <div class="flex flex-wrap gap-6">
+          <div class="flex items-center gap-3">
+            <div class="text-3xl bounce-soft">👶</div>
+            <div>
+              <div class="font-bold">От 1 года</div>
+              <div class="text-sm text-ink/60">принимаем малышей</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="text-3xl bounce-soft" style="animation-delay: 0.3s;">🎬</div>
+            <div>
+              <div class="font-bold">Мультики</div>
+              <div class="text-sm text-ink/60">во время лечения</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="text-3xl bounce-soft" style="animation-delay: 0.6s;">🎁</div>
+            <div>
+              <div class="font-bold">Подарок</div>
+              <div class="text-sm text-ink/60">каждому ребёнку</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="relative z-10 rounded-[3rem] overflow-hidden shadow-2xl aspect-square bg-white p-4">
+          <div class="w-full h-full rounded-[2.5rem] overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1588776813677-77aaf5595b83?w=800&q=80'); background-size: cover; background-position: center;"></div>
+        </div>
+        <!-- Floating stickers -->
+        <div class="absolute -top-8 -left-8 bg-sunny text-ink px-5 py-4 rounded-2xl shadow-xl font-bold wiggle">
+          <div class="text-xs">Рейтинг</div>
+          <div class="text-2xl font-display">4.9 ⭐</div>
+        </div>
+        <div class="absolute -bottom-6 -right-6 bg-mint text-ink px-5 py-4 rounded-2xl shadow-xl font-bold float-delayed">
+          <div class="text-xs">Счастливых детей</div>
+          <div class="text-2xl font-display">8 400+</div>
+        </div>
+        <div class="absolute top-1/2 -right-10 bg-pink text-white w-20 h-20 rounded-full flex items-center justify-center text-3xl shadow-xl float">🦄</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why us -->
+<section class="py-20 bg-white relative">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="font-display font-bold text-4xl md:text-6xl mb-4">Почему дети любят нас</h2>
+      <p class="text-ink/60 text-lg">Секрет прост — мы говорим с детьми на их языке</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card bg-sky/10 p-8 rounded-3xl text-center">
+        <div class="w-20 h-20 bg-sky rounded-3xl flex items-center justify-center text-4xl mx-auto mb-5 bounce-soft">🎮</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Игровая зона</h3>
+        <p class="text-ink/70">Приставка, конструкторы, раскраски. Ждать не скучно!</p>
+      </div>
+      <div class="card bg-sunny/20 p-8 rounded-3xl text-center">
+        <div class="w-20 h-20 bg-sunny rounded-3xl flex items-center justify-center text-4xl mx-auto mb-5 bounce-soft" style="animation-delay: 0.2s;">🎬</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Мультики на потолке</h3>
+        <p class="text-ink/70">Во время лечения ребёнок смотрит любимые мультики.</p>
+      </div>
+      <div class="card bg-pink/10 p-8 rounded-3xl text-center">
+        <div class="w-20 h-20 bg-pink rounded-3xl flex items-center justify-center text-4xl mx-auto mb-5 bounce-soft" style="animation-delay: 0.4s;">🦸</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Врачи-супергерои</h3>
+        <p class="text-ink/70">Прошли курс детской психологии. Найдём подход к любому.</p>
+      </div>
+      <div class="card bg-mint/20 p-8 rounded-3xl text-center">
+        <div class="w-20 h-20 bg-mint rounded-3xl flex items-center justify-center text-4xl mx-auto mb-5 bounce-soft" style="animation-delay: 0.6s;">🌈</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Цветные пломбы</h3>
+        <p class="text-ink/70">Ребёнок сам выбирает цвет — от розового до бирюзового!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-20 blob-bg">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="font-display font-bold text-4xl md:text-6xl mb-4">Что мы делаем</h2>
+      <p class="text-ink/60 text-lg">Весь спектр услуг — от знакомства со стоматологом до сложных случаев</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="w-16 h-16 bg-sky rounded-2xl flex items-center justify-center text-3xl mb-5">😊</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Адаптационный визит</h3>
+        <p class="text-ink/70 mb-4">Знакомство с клиникой и доктором. Без лечения. Чтобы в следующий раз ребёнок пришёл с радостью.</p>
+        <div class="font-display text-2xl text-sky-dark font-bold">500 ₽</div>
+      </div>
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="w-16 h-16 bg-pink rounded-2xl flex items-center justify-center text-3xl mb-5">🦷</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Лечение кариеса</h3>
+        <p class="text-ink/70 mb-4">Современные детские пломбы с цветным выбором. Под микроскопом, с игровым подходом.</p>
+        <div class="font-display text-2xl text-sky-dark font-bold">от 2 800 ₽</div>
+      </div>
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="w-16 h-16 bg-mint rounded-2xl flex items-center justify-center text-3xl mb-5">✨</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Серебрение зубов</h3>
+        <p class="text-ink/70 mb-4">Остановка кариеса у малышей без сверления. Быстро, безболезненно.</p>
+        <div class="font-display text-2xl text-sky-dark font-bold">от 900 ₽</div>
+      </div>
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="w-16 h-16 bg-sunny rounded-2xl flex items-center justify-center text-3xl mb-5">🪥</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Проф. чистка</h3>
+        <p class="text-ink/70 mb-4">Удаление налёта, фторирование, герметизация фиссур. Урок гигиены в подарок!</p>
+        <div class="font-display text-2xl text-sky-dark font-bold">от 2 400 ₽</div>
+      </div>
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="w-16 h-16 bg-purple rounded-2xl flex items-center justify-center text-3xl mb-5">😴</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Лечение во сне</h3>
+        <p class="text-ink/70 mb-4">Седация закисью азота или наркоз для особо тревожных. Безопасно, с анестезиологом.</p>
+        <div class="font-display text-2xl text-sky-dark font-bold">от 8 000 ₽</div>
+      </div>
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="w-16 h-16 bg-sky rounded-2xl flex items-center justify-center text-3xl mb-5">😬</div>
+        <h3 class="font-display font-bold text-2xl mb-3">Детский ортодонт</h3>
+        <p class="text-ink/70 mb-4">Пластинки, трейнеры, брекеты. Формируем правильный прикус с раннего возраста.</p>
+        <div class="font-display text-2xl text-sky-dark font-bold">от 15 000 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How it goes -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="font-display font-bold text-4xl md:text-6xl mb-4">Как проходит визит</h2>
+      <p class="text-ink/60 text-lg">4 простых шага к здоровой улыбке</p>
+    </div>
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="text-center">
+        <div class="w-24 h-24 bg-sky rounded-full flex items-center justify-center text-4xl mx-auto mb-4 relative">
+          1
+          <div class="absolute -top-2 -right-2 text-3xl">👋</div>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Знакомство</h3>
+        <p class="text-ink/70 text-sm">Показываем клинику, играем, выбираем любимого героя.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-24 h-24 bg-pink rounded-full flex items-center justify-center text-4xl mx-auto mb-4 relative">
+          2
+          <div class="absolute -top-2 -right-2 text-3xl">🔍</div>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Осмотр-игра</h3>
+        <p class="text-ink/70 text-sm">Считаем зубки, ищем «сахарных монстров». Делаем 3D-снимок.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-24 h-24 bg-mint rounded-full flex items-center justify-center text-4xl mx-auto mb-4 relative">
+          3
+          <div class="absolute -top-2 -right-2 text-3xl">🎬</div>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Лечение</h3>
+        <p class="text-ink/70 text-sm">Ребёнок смотрит мультфильм, мы работаем. Безболезненно и быстро.</p>
+      </div>
+      <div class="text-center">
+        <div class="w-24 h-24 bg-sunny rounded-full flex items-center justify-center text-4xl mx-auto mb-4 relative">
+          4
+          <div class="absolute -top-2 -right-2 text-3xl">🎁</div>
+        </div>
+        <h3 class="font-display font-bold text-xl mb-2">Подарок</h3>
+        <p class="text-ink/70 text-sm">Диплом смелого пациента и игрушка из «сундука сокровищ».</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Doctors -->
+<section id="team" class="py-20 blob-bg">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="font-display font-bold text-4xl md:text-6xl mb-4">Наши доктора-волшебники</h2>
+      <p class="text-ink/60 text-lg">Прошли специальный курс детской психологии</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="card bg-white rounded-3xl overflow-hidden shadow-lg">
+        <div class="aspect-square" style="background-image: url('https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&q=80'); background-size: cover; background-position: center;"></div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-2xl mb-1">Катя Лисичка 🦊</h3>
+          <div class="text-sky-dark text-sm font-bold mb-3">Детский стоматолог · 10 лет</div>
+          <p class="text-sm text-ink/70">«Дети зовут меня Лисичкой. Я умею рассказывать сказки и лечить зубки одновременно!»</p>
+        </div>
+      </div>
+      <div class="card bg-white rounded-3xl overflow-hidden shadow-lg">
+        <div class="aspect-square" style="background-image: url('https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500&q=80'); background-size: cover; background-position: center;"></div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-2xl mb-1">Макс Супергерой 🦸</h3>
+          <div class="text-sky-dark text-sm font-bold mb-3">Хирург · Ортодонт · 12 лет</div>
+          <p class="text-sm text-ink/70">«Спасаю зубы и боремся с „сахарными монстрами“. Со мной даже удаление — это миссия!»</p>
+        </div>
+      </div>
+      <div class="card bg-white rounded-3xl overflow-hidden shadow-lg">
+        <div class="aspect-square" style="background-image: url('https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=80'); background-size: cover; background-position: center;"></div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-2xl mb-1">Маша Пчёлка 🐝</h3>
+          <div class="text-sky-dark text-sm font-bold mb-3">Гигиенист · 7 лет</div>
+          <p class="text-sm text-ink/70">«Научу чистить зубки играючи. После моего урока дети сами просятся к зеркалу!»</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Parents -->
+<section id="parents" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="bg-gradient-to-br from-purple to-pink rounded-[3rem] p-12 md:p-16 text-white relative overflow-hidden">
+      <div class="absolute top-6 right-6 text-6xl float">❤</div>
+      <div class="absolute bottom-6 left-6 text-5xl float-delayed">⭐</div>
+      <div class="relative z-10 max-w-3xl">
+        <div class="text-4xl mb-4">👋</div>
+        <h2 class="font-display font-bold text-4xl md:text-5xl mb-6">Дорогие родители!</h2>
+        <p class="text-xl mb-6 leading-relaxed">
+          Мы понимаем, как сложно бывает уговорить ребёнка пойти к стоматологу. Именно поэтому мы создали Улыбашки — место, куда дети просятся сами.
+        </p>
+        <div class="grid md:grid-cols-2 gap-4 mb-8">
+          <div class="bg-white/20 backdrop-blur p-5 rounded-2xl flex gap-4 items-start">
+            <div class="text-2xl">💚</div>
+            <div>
+              <div class="font-bold mb-1">Никакого давления</div>
+              <div class="text-sm text-white/90">Если ребёнок не готов — не настаиваем. Придёте в другой раз.</div>
+            </div>
+          </div>
+          <div class="bg-white/20 backdrop-blur p-5 rounded-2xl flex gap-4 items-start">
+            <div class="text-2xl">🎓</div>
+            <div>
+              <div class="font-bold mb-1">Вы рядом</div>
+              <div class="text-sm text-white/90">Родители могут присутствовать на всём протяжении лечения.</div>
+            </div>
+          </div>
+          <div class="bg-white/20 backdrop-blur p-5 rounded-2xl flex gap-4 items-start">
+            <div class="text-2xl">📸</div>
+            <div>
+              <div class="font-bold mb-1">Всё показываем</div>
+              <div class="text-sm text-white/90">Внутриротовая камера — видите каждый зубик ребёнка на экране.</div>
+            </div>
+          </div>
+          <div class="bg-white/20 backdrop-blur p-5 rounded-2xl flex gap-4 items-start">
+            <div class="text-2xl">💳</div>
+            <div>
+              <div class="font-bold mb-1">Честные цены</div>
+              <div class="text-sm text-white/90">Сначала план и смета — потом лечение. Никаких сюрпризов.</div>
+            </div>
+          </div>
+        </div>
+        <a href="#form" class="bg-white text-purple px-8 py-4 rounded-full font-bold text-lg inline-block hover:bg-cream transition">Записать ребёнка</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="py-20 blob-bg">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <h2 class="font-display font-bold text-4xl md:text-6xl mb-4">Отзывы родителей</h2>
+      <div class="flex justify-center items-center gap-2 text-lg">
+        <span class="text-2xl">⭐⭐⭐⭐⭐</span>
+        <span class="font-bold">4.9 · 520+ отзывов</span>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="text-pink text-xl mb-4">★★★★★</div>
+        <p class="text-ink/80 mb-6 leading-relaxed">Сын всегда боялся стоматологов — рыдал в голос. В Улыбашках его встретила Катя-Лисичка, минут 15 играли, смотрели инструменты. Через час ушли с залеченным зубом и игрушкой. Ребёнок спрашивает, когда мы ещё пойдём!</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-sky rounded-full flex items-center justify-center text-white font-bold">О</div>
+          <div>
+            <div class="font-bold">Оксана, мама Кирилла (5 лет)</div>
+            <div class="text-sm text-ink/60">лечение кариеса</div>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-white p-8 rounded-3xl shadow-lg">
+        <div class="text-pink text-xl mb-4">★★★★★</div>
+        <p class="text-ink/80 mb-6 leading-relaxed">Дочке 3 года, поставили 4 пломбы во сне. Были сомнения насчёт наркоза, но анестезиолог всё объяснил, показал оборудование. Всё прошло идеально, дочка проснулась весёлая. Качество работы — отличное.</p>
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-pink rounded-full flex items-center justify-center text-white font-bold">Н</div>
+          <div>
+            <div class="font-bold">Наталья, мама Алисы (3 года)</div>
+            <div class="text-sm text-ink/60">лечение во сне</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Form -->
+<section id="form" class="py-20 bg-gradient-to-br from-sky to-sky-dark text-white relative overflow-hidden">
+  <div class="absolute top-10 left-10 text-6xl float opacity-30">🦷</div>
+  <div class="absolute bottom-10 right-10 text-6xl float-delayed opacity-30">⭐</div>
+  <div class="max-w-3xl mx-auto px-6 relative z-10">
+    <div class="text-center mb-10">
+      <h2 class="font-display font-bold text-4xl md:text-6xl mb-4">Запишите ребёнка</h2>
+      <p class="text-xl text-white/90">Перезвоним за 15 минут и подберём удобное время</p>
+    </div>
+    <form id="leadForm" class="bg-white text-ink p-8 md:p-10 rounded-[2rem] shadow-2xl space-y-5">
+      <div class="grid md:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-bold mb-2">Имя ребёнка</label>
+          <input type="text" name="childName" required class="w-full px-5 py-4 bg-cream rounded-2xl focus:bg-white border-2 border-transparent focus:border-sky outline-none transition" placeholder="Как зовут малыша?">
+        </div>
+        <div>
+          <label class="block text-sm font-bold mb-2">Возраст</label>
+          <input type="text" name="age" required class="w-full px-5 py-4 bg-cream rounded-2xl focus:bg-white border-2 border-transparent focus:border-sky outline-none transition" placeholder="Сколько лет?">
+        </div>
+      </div>
+      <div>
+        <label class="block text-sm font-bold mb-2">Ваше имя</label>
+        <input type="text" name="parentName" required class="w-full px-5 py-4 bg-cream rounded-2xl focus:bg-white border-2 border-transparent focus:border-sky outline-none transition" placeholder="Мама или папа">
+      </div>
+      <div>
+        <label class="block text-sm font-bold mb-2">Телефон</label>
+        <input type="tel" name="phone" required class="w-full px-5 py-4 bg-cream rounded-2xl focus:bg-white border-2 border-transparent focus:border-sky outline-none transition" placeholder="+7 (___) ___-__-__">
+      </div>
+      <div>
+        <label class="block text-sm font-bold mb-2">Зачем записываемся?</label>
+        <select name="service" class="w-full px-5 py-4 bg-cream rounded-2xl focus:bg-white border-2 border-transparent focus:border-sky outline-none transition">
+          <option>Адаптационный визит (знакомство)</option>
+          <option>Осмотр и консультация</option>
+          <option>Лечение кариеса</option>
+          <option>Профессиональная чистка</option>
+          <option>Лечение во сне / с седацией</option>
+          <option>Ортодонтия (брекеты, пластинки)</option>
+          <option>Другое</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-pink w-full text-white py-4 rounded-2xl font-extrabold text-xl font-display">🎉 Записаться</button>
+      <p class="text-xs text-ink/50 text-center">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+    </form>
+    <div id="formSuccess" class="hidden bg-white text-ink p-10 rounded-[2rem] text-center">
+      <div class="text-7xl mb-4 bounce-soft">🎊</div>
+      <h3 class="font-display font-bold text-3xl mb-3">Ура! Заявка отправлена</h3>
+      <p class="text-ink/70 text-lg">Мы перезвоним вам в течение 15 минут. А малышу уже готовим особенный подарок!</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-ink text-white py-12">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="flex items-center gap-2 mb-4">
+        <div class="w-12 h-12 bg-gradient-to-br from-sky to-sky-dark rounded-2xl flex items-center justify-center text-2xl">🦷</div>
+        <div>
+          <div class="font-display font-bold text-2xl">Улыбашки</div>
+          <div class="text-xs text-white/60">детская стоматология</div>
+        </div>
+      </div>
+      <p class="text-white/70 text-sm">Делаем визит к стоматологу любимой традицией с 2015 года.</p>
+    </div>
+    <div>
+      <h4 class="font-display font-bold text-xl mb-3 text-sunny">Контакты</h4>
+      <div class="text-white/70 text-sm space-y-2">
+        <div>📍 Москва, Цветной бульвар, 17</div>
+        <div>📞 <a href="tel:+74951234567" class="hover:text-sunny">+7 (495) 888-55-11</a></div>
+        <div>✉️ <a href="mailto:smile@ulybashki.ru" class="hover:text-sunny">smile@ulybashki.ru</a></div>
+        <div>🕐 Ежедневно 9:00 — 20:00</div>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-display font-bold text-xl mb-3 text-sunny">Мы в соцсетях</h4>
+      <div class="flex gap-3 mb-4">
+        <a href="#" class="w-12 h-12 bg-sky rounded-2xl flex items-center justify-center text-xl hover:bg-sky-dark transition">📷</a>
+        <a href="#" class="w-12 h-12 bg-pink rounded-2xl flex items-center justify-center text-xl hover:scale-110 transition">💬</a>
+        <a href="#" class="w-12 h-12 bg-mint rounded-2xl flex items-center justify-center text-xl hover:scale-110 transition">📱</a>
+      </div>
+      <div class="text-white/60 text-xs space-y-1">
+        <div>Лицензия № ЛО-77-01-020445</div>
+        <div>ООО «Улыбашки»</div>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 pt-8 mt-8 border-t border-white/10 text-center text-sm text-white/50">
+    © 2026 Детская стоматология «Улыбашки» · Сделано с ❤ для наших маленьких пациентов
+  </div>
+</footer>
+
+<script>
+  document.getElementById('leadForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    this.classList.add('hidden');
+    document.getElementById('formSuccess').classList.remove('hidden');
+  });
+</script>
+
+</body>
+</html>
